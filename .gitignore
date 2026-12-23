@@ -1,0 +1,39 @@
+# ANSYS Fluent and Meshing binary/solver files
+*.cas
+*.cas.h5
+*.cas.gz
+*.dat
+*.dat.h5
+*.dat.gz
+*.msh
+*.msh.h5
+*.msh.gz
+*.flprj
+*.flprz
+*.wbpj
+*_files/
+*.trn
+*.log
+cleanup-fluent-*
+
+# CAD and temporary files
+*.igs
+*.iges
+*.step
+*.stp
+*.tmp
+*.bak
+~$*
+
+# Python and local environments
+__pycache__/
+.venv/
+venv/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
